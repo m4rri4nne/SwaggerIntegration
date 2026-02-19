@@ -38,8 +38,8 @@ A **C# test automation solution** for validating APIs against their **Swagger/Op
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/api-contract-tests.git
-cd api-contract-tests
+git clone https://github.com/m4rri4nne/SwaggerIntegration.git
+cd SwaggerIntegration
 dotnet restore
 dotnet build
 ```
